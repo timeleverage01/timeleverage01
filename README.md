@@ -21,6 +21,10 @@
 - AI 에이전트와 함께 개발하기 / AIエージェントと一緒に開発すること（Google Antigravity, Gemini）
 - 일본어 (JLPT N3 준비 중) / 日本語（JLPT N3合格を目指して勉強中）
 
+## 🌐 만든 것 / 制作物
+
+- [자기소개 페이지 / 自己紹介ページ](https://<내아이디>.github.io/profile/)
+
 ## 📫 연락처 / 連絡先
 
 - GitHub: https://github.com/timeleverage01
