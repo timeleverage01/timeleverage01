@@ -23,7 +23,12 @@
 
 ## 🌐 만든 것 / 制作物
 
-- [자기소개 페이지 / 自己紹介ページ](https://<내아이디>.github.io/profile/)
+| 프로젝트 / プロジェクト | 설명 / 説明 | 기술 / 技術 | 링크 / リンク |
+|---|---|---|---|
+| 자기소개 페이지<br>自己紹介ページ | 한·일 전환, 다크모드 지원<br>日韓切り替え・ダークモード対応 | HTML, CSS, JS | Demo · Code |
+| To-Do 앱<br>ToDoアプリ | 필터, 진행률, 새로고침 후 유지<br>フィルター・進捗率・データ保持 | HTML, CSS, JS, localStorage | Demo · Code |
+
+<img src="https://raw.githubusercontent.com/timeleverage01/todo/main/images/todo_screenshot_01.png" width="360" alt="To-Do app screenshot">
 
 ## 📫 연락처 / 連絡先
 
